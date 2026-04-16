@@ -1,0 +1,3 @@
+Store ID,Product ID,Inventory Level,days_of_inventory,risk_level,recommended_action
+S003,P0002,388,58.333333333333336,HIGH,Liquidate / Transfer Excess Stock Immediately
+S004,P0012,85,38.77777777777778,HIGH,Liquidate / Transfer Excess Stock Immediately
